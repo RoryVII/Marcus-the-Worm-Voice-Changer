@@ -1,0 +1,26 @@
+# PyInstaller build artifacts & compiled executables (upload .exe to GitHub Releases instead!)
+build/
+dist/
+*.spec
+*.exe
+
+# Recorded user voice clips (don't accidentally push personal recordings!)
+marcus_latest.wav
+marcus_output.wav
+*.wav
+*.mp3
+*.mov
+*.mp4
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# VS Code & OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
